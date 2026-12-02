@@ -15,8 +15,8 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<a class="fixed float-left w-screen" href="http://3ndavis.com">
-	<img class="w-1/10" alt="3ND" src={endicon} />
+<a class="fixed float-left w-[9vw]" href="http://3ndavis.com">
+	<img alt="3ND" src={endicon} />
 </a>
 
 {#key data.pathname}

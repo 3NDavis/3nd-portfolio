@@ -21,7 +21,7 @@
 
 <style>
 /* Extra small devices (phones, 600px and down) */
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 800px) {
     .mobileWidth{
         width: 100%;
     }
@@ -35,8 +35,11 @@
     .highlightH{
         height: 20vw;
     }
+    .bottom{
+        height: 12vw;
+    }
 }
-@media only screen and (min-width: 600px){
+@media only screen and (min-width: 800px){
     .mobileWidth{
         width: 100%;
     }
@@ -48,6 +51,9 @@
     }
     .highlightH{
         height: 11vw;
+    }
+    .bottom{
+        height: 3vw;
     }
 }
 </style>
@@ -153,6 +159,6 @@
                 </div>
             </div>
         </div>
-        <div class="h-[4vw]"></div>
+        <div class="bottom"></div>
     </full-bento>
 </div-center>

@@ -34,7 +34,7 @@ body{
 
 }
 /* Extra small devices (phones, 600px and down) */
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 800px) {
     h1{
         font-size: 5vw;
         font-weight: bold;
@@ -71,7 +71,7 @@ body{
         font-size: 2vw;
     }
 }
-@media only screen and (min-width: 600px) {
+@media only screen and (min-width: 800px) {
     h1{
         font-size: 1.5vw;
         font-weight: bold;
