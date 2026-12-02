@@ -38,7 +38,7 @@
         height: 20vw;
     }
     .bottom{
-        height: 12vw;
+        height: 80px;
     }
 }
 @media only screen and (min-width: 800px){
