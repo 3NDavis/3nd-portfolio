@@ -33,7 +33,7 @@ body{
 
 
 }
-/* Extra small devices (phones, 600px and down) */
+/* Extra small devices (phones, 800px and down) */
 @media only screen and (max-width: 800px) {
     h1{
         font-size: 5vw;
@@ -51,7 +51,7 @@ body{
     }
 
     h4{
-        font-size: 1vw;
+        font-size: 2vw;
         font-weight: bolder;
     }
 
@@ -115,6 +115,14 @@ a{
 
 a:hover{
     color: #F7DBFFFF;
+}
+
+a.orange{
+    color: #FD763FFF;
+}
+
+a.orange:hover{
+    color: #CE82E2FF;
 }
 
 pre{

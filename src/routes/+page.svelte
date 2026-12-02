@@ -1,19 +1,21 @@
 <script lang="ts">
 // @ts-nocheck
+    import doc from '#lib/assets/document-orange-circle.svg'
+    
     import Socials from '#lib/components/socials.svelte';
     import Highlight from '#lib/components/highlight-bento.svelte';
     import About from "./about.md"
     
-    import { Gallery, Popover } from "flowbite-svelte";
+    import { Tooltip, Popover } from "flowbite-svelte";
     const projects = [
-        { alt: "Right As Rain", src: "/app-icons/right-as-rain.png" },
-        { alt: "Shooting Star", src: "/app-icons/shooting-star.png" },
-        { alt: "Grid Combat Tetris", src: "/app-icons/synthset.png" },
+        { alt: "Right As Rain", src: "/app-icons/right-as-rain.png", slug:"https://studio-forecast.itch.io/right-as-rain", popoverTitle: "Right As Rain", popoverContent:"A Weather Themed PVP Bullethell" },
+        { alt: "Shooting Star", src: "/app-icons/shooting-star.png", slug:"/projects/Shooting-Star", popoverTitle: "Shooting Stars", popoverContent:"A cozy puzzle game about repairing constellations" },
+        { alt: "Grid Combat Tetris", src: "/app-icons/synthset.png", slug:"https://3ndavis.itch.io/grid-combat-tetris", popoverTitle: "Grid Combat Tetris", popoverContent:"Grid based combat that creates the pieces for a tetris board" },
     ];
         const tools = [
-        { alt: "Shared Values", src: "/app-icons/shared-value.png", popoverTitle: "Shared Values", popoverContent:"A unity inspector dependency injection framework" },
-        { alt: "Gizmo Extensions", src: "/app-icons/so-controller.png", popoverTitle: "Scriptable Object Character Controller", popoverContent:"A codeless reprogrammable character controller" },
-        { alt: "Perspective", src: "/app-icons/perspective.png", popoverTitle: "Perspective Builder", popoverContent:"Move an object while retaining an object's position relative to a perspective" },
+        { alt: "Shared Values", src: "/app-icons/shared-value.png", slug:"/tools/Shared-Values", popoverTitle: "Shared Values", popoverContent:"A unity inspector dependency injection framework" },
+        { alt: "SO Controller", src: "/app-icons/so-controller.png", slug:"/tools/Gizmo-Extensions", popoverTitle: "Scriptable Object Character Controller", popoverContent:"A codeless reprogrammable character controller" },
+        { alt: "Perspective", src: "/app-icons/perspective.png", slug:"/tools/Perspective-Builder", popoverTitle: "Perspective Builder", popoverContent:"Move an object while retaining an object's position relative to a perspective" },
     ];
 
     let { data } = $props();
@@ -63,8 +65,9 @@
         <div class="mobileGrid grid-cols-4">
             <!-- Left Pillar -->
             <div class="col-start-1 col-span-3">
+                <!-- top -->
                 <div class="row-span-5 mobileGrid grid-cols-5">
-                <!-- about -->
+                    <!-- about -->
                     <div class="col-span-3 padded mobileWidth">
                         <bento-box class="full">
                             <div class="mr-[4vw] mb-15">
@@ -76,7 +79,7 @@
                             </div>
                         </bento-box>
                     </div>
-                <!-- highlight -->
+                    <!-- highlight -->
                     <div class="col-span-2 padded mobileWidth">
                         <bento-box class="h-full">
                             <bento-label>Highlights</bento-label>
@@ -90,38 +93,43 @@
                         </bento-box>
                     </div>
                 </div>
+                <!-- bottom -->
                 <div class="row-span-2 mobileGrid grid-cols-2">
-                <!-- projects -->
+                    <!-- projects -->
                     <div class="padded mobileWidth">
-                        <a href="/projects">
-                            <!-- <bento-box class="full"> -->
-                            <bento-box class="hoverable full">
+                        <bento-box class="full">
+                            <a href="/projects" class="orange">
                                 <bento-label>Projects</bento-label>
-                                <div class="content-center">
-                                    <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] place-content-center">
-                                        {#each projects as project}
-                                            <img class="growhover" src={project.src} alt={project.alt} />
-                                        {/each}
-                                    </div>
+                            </a>
+                            <div class="content-center">
+                                <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] place-content-center">
+                                    {#each projects as project}
+                                    <a href="{project.slug}">
+                                        <img class="growhover" src={project.src} alt={project.alt} />
+                                        <Popover class="popover text-[.6vw]" title={project.popoverTitle}>{project.popoverContent}</Popover>
+                                    </a>
+                                    {/each}
                                 </div>
-                            </bento-box>
-                        </a>
+                            </div>
+                        </bento-box>
                     </div>
-                <!-- tools -->
+                    <!-- tools -->
                     <div class="padded mobileWidth">
-                        <a href="/tools">
-                            <bento-box class="hoverable full">
+                        <bento-box class="full">
+                            <a href="/tools" class="orange">
                                 <bento-label>Tools</bento-label>
-                                    <div class="p-[5%] content-center">
-                                        <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] place-content-center">
-                                            {#each tools as item}
-                                                <img class="growhover" src={item.src} alt={item.alt} />
-                                                <Popover class="popover text-[.6vw]" title={item.popoverTitle}>{item.popoverContent}</Popover>
-                                            {/each}
-                                        </div>
+                            </a>
+                            <div class="p-[5%] content-center">
+                                <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] place-content-center">
+                                    {#each tools as item}
+                                        <a href="{item.slug}">
+                                            <img class="growhover" src={item.src} alt={item.alt} />
+                                            <Popover class="popover text-[.6vw]" title={item.popoverTitle}>{item.popoverContent}</Popover>
+                                        </a>
+                                    {/each}
                                 </div>
-                            </bento-box>
-                        </a>
+                            </div>
+                        </bento-box>
                     </div>
                 </div>
             </div>
@@ -143,6 +151,15 @@
                                     <hr class="skill-divider" />
                                 </div>
                             {/each}
+                        </div>
+                        <h4 class="text-[1.2vw] text-center">Resumé</h4>
+                        <div class="grid grid-rows-1 justify-center">
+                            <div  class="w-[3.5vw]">
+                                <a href="/resume">
+                                    <Tooltip class="tooltip" arrow={false}>Resumé</Tooltip>
+                                    <img class="growhover" alt="Resumé" src={doc} />
+                                </a>
+                            </div>
                         </div>
                     </bento-box>
                 </div>
