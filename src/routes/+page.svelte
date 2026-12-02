@@ -74,7 +74,7 @@
                                 <h2 class="mt-1 pb-2">Hi, I'm Ethan Davis.</h2>
                                 <About/>
                             </div>
-                            <div class="absolute w-[96%] bottom-[0.5vw]">
+                            <div class="w-full bottom-0">
                                 <Socials/>
                             </div>
                         </bento-box>

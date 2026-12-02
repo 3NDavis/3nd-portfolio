@@ -11,7 +11,7 @@
     }
 </script>
 
-<div class="grid-cols-8 gap-[.5vw] grid">
+<div class="grid-cols-7 gap-[.5vw] grid">
     <button onclick={openEmail}>
         <Tooltip class="tooltip" arrow={false}>Email</Tooltip>
         <img class="h-full growhover" alt="Email" src={email} />
@@ -24,7 +24,7 @@
             </a>
         {/await}
     {/each}
-    <a class="col-start-8 col-end-8" href="/resume">
+    <a class="col-start-7" href="/resume">
                 <Tooltip class="tooltip" arrow={false}>Resumé</Tooltip>
         <img class="h-full growhover" alt="Resumé" src={doc} />
     </a>
