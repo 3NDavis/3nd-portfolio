@@ -99,12 +99,12 @@ In most character controllers you are be able to change the speed, jump force, a
 Behaviors were my solution to letting me change the controller logic on the same character controller in addition to changing the values. 
 
 For example:
->
-`VelocityMovementbehavior`: sets <u>velocity</u> to based on $input * speed$.
->
-`TeleportMovementbehavior`: sets <u>position</u> based on $input * distance$
->
-Both the behaviors above inherit from `MovementBehavior`, so the `MovementControllerComponent` could use either of them, and even change the one its using at runtime.
+
+>`VelocityMovementbehavior`: sets <u>velocity</u> to based on $input * speed$.
+
+>`TeleportMovementbehavior`: sets <u>position</u> based on $input * distance$
+
+>Both the behaviors above inherit from `MovementBehavior`, so the `MovementControllerComponent` could use either of them, and even change the one its using at runtime.
 
 The tool contains behaviors for the following:
 - movement: velocity, teleport in direction, teleport to position.
