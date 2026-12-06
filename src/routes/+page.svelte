@@ -8,20 +8,26 @@
     
     import { Tooltip, Popover } from "flowbite-svelte";
     const projects = [
-        { alt: "Right As Rain", src: "/app-icons/right-as-rain.png", slug:"https://studio-forecast.itch.io/right-as-rain", popoverTitle: "Right As Rain", popoverContent:"A Weather Themed PVP Bullethell" },
-        { alt: "Shooting Star", src: "/app-icons/shooting-star.png", slug:"/projects/Shooting-Star", popoverTitle: "Shooting Stars", popoverContent:"A cozy puzzle game about repairing constellations" },
+        //https://studio-forecast.itch.io/right-as-rain
+        { alt: "Right As Rain", src: "/app-icons/right-as-rain.png", slug:"/projects/Right-As-Rain", popoverTitle: "Right As Rain", popoverContent:"A Weather Themed PVP Bullethell" },
+        { alt: "Shooting Star", src: "/app-icons/shooting-star.png", slug:"/projects/Shooting-Stars", popoverTitle: "Shooting Stars", popoverContent:"A cozy puzzle game about repairing constellations" },
         { alt: "Grid Combat Tetris", src: "/app-icons/synthset.png", slug:"https://3ndavis.itch.io/grid-combat-tetris", popoverTitle: "Grid Combat Tetris", popoverContent:"Grid based combat that creates the pieces for a tetris board" },
     ];
         const tools = [
         { alt: "Shared Values", src: "/app-icons/shared-value.png", slug:"/tools/Shared-Values", popoverTitle: "Shared Values", popoverContent:"A unity inspector dependency injection framework" },
-        { alt: "SO Controller", src: "/app-icons/so-controller.png", slug:"/tools/Gizmo-Extensions", popoverTitle: "Scriptable Object Character Controller", popoverContent:"A codeless reprogrammable character controller" },
-        { alt: "Perspective", src: "/app-icons/perspective.png", slug:"/tools/Perspective-Builder", popoverTitle: "Perspective Builder", popoverContent:"Move an object while retaining an object's position relative to a perspective" },
+        { alt: "SO Controller", src: "/app-icons/so-controller.png", slug:"/tools/SO-Character-Controller", popoverTitle: "Scriptable Object Character Controller", popoverContent:"A codeless reprogrammable character controller" },
+        { alt: "Perspective", src: "/app-icons/perspective.png", slug:"/tools/Perspective-Tool", popoverTitle: "Perspective Builder", popoverContent:"Move an object while retaining an object's position relative to a perspective" },
     ];
 
     let { data } = $props();
 </script>
 
 <style>
+h2{
+    font-size: 1.5vw;
+    font-weight: bold;
+    padding-top: 0px;
+}
 /* Extra small devices (phones, 600px and down) */
 @media only screen and (max-width: 800px) {
     .mobileWidth{
@@ -68,13 +74,13 @@
                 <!-- top -->
                 <div class="row-span-5 mobileGrid grid-cols-5">
                     <!-- about -->
-                    <div class="col-span-3 padded mobileWidth">
+                    <div class="col-span-3 padded mobileWidth full">
                         <bento-box class="full">
                             <div class="mr-[4vw] mb-15">
-                                <h2 class="mt-1 pb-2">Hi, I'm Ethan Davis.</h2>
+                                <h2>Hi, I'm Ethan Davis.</h2>
                                 <About/>
                             </div>
-                            <div class="w-full bottom-0">
+                            <div class="absolute w-[96%] bottom-[.5vw]">
                                 <Socials/>
                             </div>
                         </bento-box>
@@ -102,10 +108,10 @@
                                 <bento-label>Projects</bento-label>
                             </a>
                             <div class="content-center">
-                                <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] place-content-center">
+                                <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] content-center">
                                     {#each projects as project}
                                     <a href="{project.slug}">
-                                        <img class="growhover" src={project.src} alt={project.alt} />
+                                        <img class="growhover w-full" src={project.src} alt={project.alt} />
                                         <Popover class="popover text-[.6vw]" title={project.popoverTitle}>{project.popoverContent}</Popover>
                                     </a>
                                     {/each}

@@ -73,12 +73,16 @@ body{
 }
 @media only screen and (min-width: 800px) {
     h1{
+        padding-top: 1vw;
+        padding-bottom: 1vw;
         font-size: 1.5vw;
         font-weight: bold;
     }
 
     h2{
-        font-size: 1.3vw;
+        padding-top: 1vw;
+        padding-bottom: .5vw;
+        font-size: 1.2vw;
         font-weight: bolder;
     }
 
@@ -95,6 +99,24 @@ body{
     h5{
         font-size: .6vw;
         font-weight: 500;
+    }
+    table{
+        border-color:#FD763FFF;
+        border-width: .1vw;
+        margin-top: 1vw;
+        margin-bottom: 1vw;
+    }
+    tr{
+        border-color:#FD763FFF;
+        border-width: .1vw;
+    }
+    td{
+        padding-left: 1vw;
+        padding-right: 1vw;
+        padding-top: .2vw;
+        padding-bottom: .2vw;
+        border-color:#FD763FFF;
+        border-width: .1vw;
     }
     bento-label{
         display: block;
@@ -141,9 +163,15 @@ pre{
 }
 
 blockquote{
+    background-color: #1F2430;
+    color: #CE82E2;
+    padding-left: 1vw;
+    padding-top: .2vw;
+    padding-bottom: .2vw;
     margin-left: 2%;
     margin-top: 1%;
     margin-bottom: 1%;
+    border-radius: .3vw;
 }
 
 code{

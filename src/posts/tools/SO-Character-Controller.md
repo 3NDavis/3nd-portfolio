@@ -113,7 +113,7 @@ The tool contains behaviors for the following:
 ## Actions
 Unlike behaviors which are meant to be called from `Update`, actions are meant to be called from an event callback(like a button or a behavior trigger), they can be called from different parts of a button press, have cooldowns, delays, trigger effects using my [SOEffects] tool, and more.
 
-<img src={inheritanceSrc} alt="" class="mdImage"/>
+<center><img src={inheritanceSrc} alt="" class="mdImage"/></center>
 
 Actions are where the majority of this tools versatility lie. Especially the attacks. In the prototype of Right As Rain every single attack had its own script. All attacks are now one of two attacks
 - A projectile, something that can damage

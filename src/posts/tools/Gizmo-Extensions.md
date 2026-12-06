@@ -26,7 +26,7 @@ See the <a href="https://github.com/3NDavis/Unity-Gizmos-Extensions">GitHub Here
 For certain projects in Unity I have wanted to draw more complex gizmos than lines. These gizmos are primarily for developer use (mainly designers) however, I have also been mindful of exposing them to the player level/character editors, so I added runtime compatible versions for some of them as well.<br><br>
 ## Included Editor Gizmos
 
-<br><img src={toolSrc} alt="Included Gizmos"><br>
+<br><center><img src={toolSrc} alt="Included Gizmos"></center><br>
 
 These are the basic gizmos included that are in the tool
 - Rectangles (including squares, and triangles)
@@ -46,7 +46,7 @@ These are the basic gizmos included that are in the tool
 
 # Runtime Gizmos<br>
 
-<br><img src={runtimeSrc} alt="Runtime Gizmos"><br>
+<br><center><img src={runtimeSrc} alt="Runtime Gizmos"></center><br>
 
 Many of the tools I have made rely quite heavily on gizmos for designers and developers to be able to visualize what is happening more effectively. However, this breaks down for any player level editors since gizmos are completely stripped from builds.<br><br>
 

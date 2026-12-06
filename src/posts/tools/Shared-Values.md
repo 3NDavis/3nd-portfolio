@@ -53,7 +53,7 @@ The core of the tool is <u>SharedValueReference</u> which is essentially a point
 - A super global `SharedValue` (Scene independent, synced across objects)
 - An instanced `SharedValue` (synced across all other references that use the same instancer)
 
-<img src={functionSrc} alt="" class="mdImage"/>
+<center><img src={functionSrc} alt="" class="mdImage"/></center>
 
 The value can be set via a script, and for a `SharedValue`, via a `UnityEvent`:
 - `Value = newValue`
@@ -77,7 +77,7 @@ There are currently 5 modules to Shared Values, the following 3 have the **same 
 	- Can broadcast up to 4 values in the same event 
 - Networked - **Online Multiplayer Integration** (Using Fishnet Networking)
 
-<img src={structureSrc} alt="" class="mdImage"/>
+<center><img src={structureSrc} alt="" class="mdImage"/></center>
 
 The 2 below are modules that use a slightly different structure, but use `SharedValueReference`, and follow the same design principles .
 - Upgradable - Stores equations, and get different outputs depending on the inputs

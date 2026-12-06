@@ -42,8 +42,6 @@ To build a constellation the sockets could not be on the same plane, otherwize t
 # Solution
 I realized that in order to preserve the constellation you needed to get the line between the solved perspecive camera position, and the objects position. By storing that line, you could then move the object along that line and update the scale accordingly. This perfectly preserved the perspective, while letting the designer adjust the world position making the solution more difficult.<br><br>
 
-<div-center>
-  <img src={toolSrc} alt="" class="mdImage"/>
-</div-center>
+<center>  <img src={toolSrc} alt="" class="mdImage"/></center>
 
 <br><br>Now designers can build along the same plane then adjust the positions leading to much faster puzzle creation.
