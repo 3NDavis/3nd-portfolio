@@ -23,13 +23,16 @@
 </script>
 
 <style>
-h2{
-    font-size: 1.5vw;
-    font-weight: bold;
-    padding-top: 0px;
-}
+
 /* Extra small devices (phones, 600px and down) */
 @media only screen and (max-width: 800px) {
+    h2{
+        font-size: 4vw;
+        font-weight: bold;
+    }
+    .topPadding{
+        padding-top: 10vw;
+    }
     .mobileWidth{
         width: 100%;
     }
@@ -48,6 +51,13 @@ h2{
     }
 }
 @media only screen and (min-width: 800px){
+    h2{
+        font-size: 1.5vw;
+        font-weight: bold;
+    }
+    .topPadding{
+        padding-top: 3vw;
+    }
     .mobileWidth{
         width: 100%;
     }
@@ -66,7 +76,7 @@ h2{
 }
 </style>
 
-<div-center class="pt-[3vw]">
+<div-center class="topPadding">
     <full-bento>
         <div class="mobileGrid grid-cols-4">
             <!-- Left Pillar -->
@@ -105,7 +115,7 @@ h2{
                     <div class="padded mobileWidth">
                         <bento-box class="full">
                             <a href="/projects" class="orange">
-                                <bento-label>Projects</bento-label>
+                                <bento-label>Games I Made</bento-label>
                             </a>
                             <div class="content-center">
                                 <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] content-center">
@@ -123,7 +133,7 @@ h2{
                     <div class="padded mobileWidth">
                         <bento-box class="full">
                             <a href="/tools" class="orange">
-                                <bento-label>Tools</bento-label>
+                                <bento-label>Tools I Made</bento-label>
                             </a>
                             <div class="p-[5%] content-center">
                                 <div class="grid grid-cols-3 gap-[1.5vw] mx-[1vw] place-content-center">
@@ -158,7 +168,7 @@ h2{
                                 </div>
                             {/each}
                         </div>
-                        <h4 class="text-[1.2vw] text-center">Resumé</h4>
+                        <!-- <h4 class="text-[1.2vw] text-center">Resumé</h4>
                         <div class="grid grid-rows-1 justify-center">
                             <div  class="w-[3.5vw]">
                                 <a href="/resume">
@@ -166,7 +176,7 @@ h2{
                                     <img class="growhover" alt="Resumé" src={doc} />
                                 </a>
                             </div>
-                        </div>
+                        </div> -->
                     </bento-box>
                 </div>
             <!-- languages -->

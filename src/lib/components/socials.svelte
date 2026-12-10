@@ -10,7 +10,9 @@
         window.location.href = "mailto:ethanongeneral@gmail.com"
     }
 </script>
-
+<div class="grid-cols-7 gap-[.5vw] grid">
+<h4 class="col-start-7">Resumé</h4>
+</div>
 <div class="grid-cols-7 gap-[.5vw] grid">
     <button onclick={openEmail}>
         <Tooltip class="tooltip" arrow={false}>Email</Tooltip>
@@ -25,7 +27,8 @@
         {/await}
     {/each}
     <a class="col-start-7" href="/resume">
-                <Tooltip class="tooltip" arrow={false}>Resumé</Tooltip>
+        <!-- <h5 class="text-center">Resumé</h5> -->
+        <Tooltip class="tooltip" arrow={false}>Resumé</Tooltip>
         <img class="h-full growhover" alt="Resumé" src={doc} />
     </a>
 </div>

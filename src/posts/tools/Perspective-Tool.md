@@ -3,7 +3,7 @@ title: Perspective Builder
 description: A tool to keep an object's perspective's position the same while changing its world position
 published: true
 highlight: false
-backgroundColor: "#E6F1F698"
+backgroundColor: "#E6F1F6E0"
 borderColor: "#353B6BFF"
 textColor: "#000000FF"
 titleColor: "#E6F1F6FF"

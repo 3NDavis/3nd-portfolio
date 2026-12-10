@@ -4,10 +4,10 @@ description: A cozy game about fixing constellations
 published: true
 highlight: true
 priority: 10
-backgroundColor: "#C3C0E0CC"
+backgroundColor: "#C3C0E0E0"
 borderColor: "#7876A4FF"
 titleColor: "#C3C0E0FF"
-textColor: "#5754A4FF"
+textColor: "#000000FF"
 iconsrc: shooting-stars
 iconAltText: Shooting Stars
 skills:

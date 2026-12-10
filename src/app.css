@@ -46,7 +46,7 @@ body{
     }
 
     h3{
-        font-size: 2vw;
+        font-size: 3vw;
         font-weight: normal;
     }
 
@@ -65,10 +65,10 @@ body{
 
         /* color: #FD763F; */
         font-weight: 600;
-        font-size: 3.5vw;
+        font-size: 3.8vw;
     }
     skill-label{
-        font-size: 2vw;
+        font-size: 3vw;
     }
 }
 @media only screen and (min-width: 800px) {
@@ -267,7 +267,7 @@ skill-label{
 
     /* border */
     border-width: .1vw;
-    border-radius: 2vw;
+    border-radius: 4vw;
     border-color: #FD763FFF;
     
     /* text */
@@ -275,6 +275,7 @@ skill-label{
     align-content: center;
     color:#FD763FFF;
 
+    text-wrap-mode: nowrap;
     
     transition: 50ms;
 }
