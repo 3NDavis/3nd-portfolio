@@ -275,8 +275,6 @@ skill-label{
     align-content: center;
     color:#FD763FFF;
 
-    text-wrap-mode: nowrap;
-    
     transition: 50ms;
 }
 
